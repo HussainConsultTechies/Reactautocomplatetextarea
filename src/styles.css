@@ -1,0 +1,17 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.instruction,
+.container {
+  margin: 20px;
+  width: 400px;
+  height: 70px;
+}
+
+.my-textarea {
+  font-size: 20px;
+  padding: 5px;
+  border: 2px solid black;
+}
